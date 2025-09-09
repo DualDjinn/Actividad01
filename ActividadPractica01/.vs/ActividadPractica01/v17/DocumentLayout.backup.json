@@ -1,0 +1,243 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\data\\billrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:data\\billrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\domain\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:domain\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\services\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:services\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\domain\\detailbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:domain\\detailbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\data\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:data\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\data\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:data\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\data\\ibillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:data\\ibillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|c:\\users\\stefano\\source\\repos\\actividadpractica01\\domain\\parameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288BC671-09C6-4BD5-A89A-DB98F256C1C6}|ActividadPractica01.csproj|solutionrelative:domain\\parameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BillRespository.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\BillRespository.cs",
+              "RelativeDocumentMoniker": "Data\\BillRespository.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\BillRespository.cs",
+              "RelativeToolTip": "Data\\BillRespository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwFUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:49:31.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IBillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\IBillRepository.cs",
+              "RelativeDocumentMoniker": "Data\\IBillRepository.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\IBillRepository.cs",
+              "RelativeToolTip": "Data\\IBillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:46:32.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetailBill.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\DetailBill.cs",
+              "RelativeDocumentMoniker": "Domain\\DetailBill.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\DetailBill.cs",
+              "RelativeToolTip": "Domain\\DetailBill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:29:20.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Bill.cs",
+              "RelativeDocumentMoniker": "Domain\\Bill.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Bill.cs",
+              "RelativeToolTip": "Domain\\Bill.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswDQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:29:05.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BillService.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Services\\BillService.cs",
+              "RelativeDocumentMoniker": "Services\\BillService.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Services\\BillService.cs",
+              "RelativeToolTip": "Services\\BillService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T01:41:17.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:51:22.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Product.cs",
+              "RelativeToolTip": "Domain\\Product.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:51:04.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Parameter.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Parameter.cs",
+              "RelativeDocumentMoniker": "Domain\\Parameter.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Domain\\Parameter.cs",
+              "RelativeToolTip": "Domain\\Parameter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:50:47.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\ProductRepository.cs",
+              "RelativeToolTip": "Data\\ProductRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwEIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:43:35.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\IProductRepository.cs",
+              "RelativeToolTip": "Data\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:43:23.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\DataHelper.cs",
+              "RelativeDocumentMoniker": "Data\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Data\\DataHelper.cs",
+              "RelativeToolTip": "Data\\DataHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:41:34.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Stefano\\source\\repos\\ActividadPractica01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:32:56.701Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 33,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
